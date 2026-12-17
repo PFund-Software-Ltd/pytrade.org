@@ -1,6 +1,6 @@
 <img src="afterpython/static/banner.png" width="888" alt="PyTrade.org Banner"> 
 
-[![X](https://img.shields.io/twitter/follow/pytradeorg?style=social)](https://x.com/pytradeorg)
+[![X](https://img.shields.io/twitter/follow/pytradeorg?style=social)](https://x.com/intent/follow?screen_name=pytradeorg)
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/PFund-Software-Ltd/pytrade.org)
 
 # PyTrade: Where Python Trading Begins
