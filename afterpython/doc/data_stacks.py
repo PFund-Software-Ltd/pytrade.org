@@ -71,6 +71,12 @@ def _(ProjectStatus, repos_table):
             "Historical Data": False,
             "Streaming Data": True,
         },
+        "bytx": {
+            "github": "byttrade-org/bytx",
+            "Status": ProjectStatus.ACTIVE,
+            "Historical Data": False,
+            "Streaming Data": True,
+        },
         "FinanceDatabase": {
             "github": "jerbouma/FinanceDatabase",
             "Status": ProjectStatus.ACTIVE,

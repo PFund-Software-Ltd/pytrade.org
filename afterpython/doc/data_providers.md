@@ -16,6 +16,7 @@
 - [Finnhub](https://finnhub.io/)
 - [Tiingo](https://www.tiingo.com/)
 - [roic.ai](https://www.roic.ai/)
+- [YieldTerminal Pro](https://yieldterminalpro.com/developers)
 
 ---
 
