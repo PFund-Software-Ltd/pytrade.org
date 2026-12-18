@@ -1,13 +1,13 @@
 # /// script
 # requires-python = ">=3.13"
-# dependencies = ["marimo==0.25.2", "pytrade", "httpx2==2.16.0", "python-dotenv==1.2.4"]
+# dependencies = ["marimo==0.26.1", "pytrade"]
 #
 # [tool.uv.sources]
 # pytrade = { path = "../..", editable = true }
 # ///
 import marimo
 
-__generated_with = "0.25.2"
+__generated_with = "0.26.1"
 app = marimo.App()
 
 
@@ -16,7 +16,6 @@ def _(mo):
     mo.md(r"""
     # Data Stacks
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -41,7 +40,6 @@ def _(mo):
 
     > Disclaimer: I am the creator of `pfeed`
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -98,7 +96,6 @@ def _(ProjectStatus, repos_table):
     }
 
     repos_table(_REPOS)
-    return
 
 
 @app.cell(hide_code=True)
@@ -113,7 +110,6 @@ def _(mo):
 
     ## Data Tools
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -174,7 +170,6 @@ def _(ProjectStatus, repos_table):
     }
 
     repos_table(_REPOS)
-    return
 
 
 @app.cell(hide_code=True)
@@ -184,7 +179,6 @@ def _(mo):
 
     > Only installable databases are considered storage
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -245,7 +239,6 @@ def _(ProjectStatus, repos_table):
     }
 
     repos_table(_REPOS)
-    return
 
 
 @app.cell(hide_code=True)
@@ -253,7 +246,6 @@ def _(mo):
     mo.md(r"""
     ## Data Streaming
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -282,7 +274,6 @@ def _(ProjectStatus, repos_table):
     }
 
     repos_table(_REPOS)
-    return
 
 
 @app.cell(hide_code=True)
@@ -290,7 +281,6 @@ def _(mo):
     mo.md(r"""
     ## Data Preparation & Validation
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -327,7 +317,6 @@ def _(ProjectStatus, repos_table):
     }
 
     repos_table(_REPOS)
-    return
 
 
 @app.cell(hide_code=True)
@@ -335,7 +324,6 @@ def _(mo):
     mo.md(r"""
     ## Data Orchestration
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -368,7 +356,6 @@ def _(ProjectStatus, repos_table):
     }
 
     repos_table(_REPOS)
-    return
 
 
 if __name__ == "__main__":

@@ -1,13 +1,13 @@
 # /// script
 # requires-python = ">=3.13"
-# dependencies = ["marimo==0.25.2", "pytrade", "httpx2==2.16.0", "python-dotenv==1.2.4"]
+# dependencies = ["marimo==0.26.1", "pytrade"]
 #
 # [tool.uv.sources]
 # pytrade = { path = "../..", editable = true }
 # ///
 import marimo
 
-__generated_with = "0.25.2"
+__generated_with = "0.26.1"
 app = marimo.App()
 
 
@@ -16,7 +16,6 @@ def _(mo):
     mo.md(r"""
     # 🚀 AI Trading
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -41,7 +40,6 @@ def _(mo):
 
     > Disclaimer: I am the creator of 🐘 `alphafund`
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -134,7 +132,6 @@ def _(ProjectStatus, repos_table):
         },
     }
     repos_table(_REPOS)
-    return
 
 
 @app.cell(hide_code=True)
@@ -192,7 +189,6 @@ def _(mo):
 
     ## Agent Frameworks
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -233,7 +229,6 @@ def _(ProjectStatus, repos_table):
     
     }
     repos_table(_REPOS)
-    return
 
 
 @app.cell(hide_code=True)
@@ -241,7 +236,6 @@ def _(mo):
     mo.md(r"""
     ## LLM Frameworks
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -261,7 +255,6 @@ def _(ProjectStatus, repos_table):
         },
     }
     repos_table(_REPOS)
-    return
 
 
 @app.cell(hide_code=True)
@@ -296,7 +289,6 @@ def _(mo):
     <!-- [Blog](https://pytrade.org/blog) and labs on the [TradeLabs](https://pytrade.org). -->
     <!-- ::: -->
     """)
-    return
 
 
 if __name__ == "__main__":
