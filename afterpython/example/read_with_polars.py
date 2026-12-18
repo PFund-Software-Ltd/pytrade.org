@@ -1,15 +1,15 @@
 # /// script
 # dependencies = [
-#     "marimo==0.25.2",
-#     "pfeed[bybit]==0.0.24",
-#     "polars==2.1.0",
+#     "marimo==0.26.1",
+#     "pfeed[bybit]==0.0.27",
+#     "polars==2.2.0",
 # ]
 # requires-python = ">=3.13"
 # ///
 
 import marimo
 
-__generated_with = "0.25.2"
+__generated_with = "0.26.1"
 app = marimo.App()
 
 
@@ -25,7 +25,6 @@ def _(mo):
     molab_badge: true
     ---
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -34,7 +33,6 @@ def _(mo):
     > Built with [pfeed →](https://pfeed.pfund.ai), an open-source data library by PFund,
     > which also maintains PyTrade.org.
     """)
-    return
 
 
 @app.cell
@@ -53,7 +51,6 @@ def _(mo):
     Download one day of 1-minute ETH perpetual bars from Bybit, and store them
     locally with `ParquetIO()`.
     """)
-    return
 
 
 @app.cell
@@ -97,7 +94,6 @@ def _(data_path, df, mo):
     So polars can read them directly. With `hive_partitioning=True`, every `key=value`
     folder becomes a column, and filtering on those columns only reads the matching files.
     """)
-    return
 
 
 @app.cell
@@ -115,7 +111,6 @@ def _(data_path, pl):
         .collect()
     )
     polars_df
-    return
 
 
 if __name__ == "__main__":
