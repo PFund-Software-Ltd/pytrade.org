@@ -9,7 +9,18 @@
 [PyTrade](https://pytrade.org) is an **open-source learning website** for Python trading, with **free resources** for people to get started with using Python for **AI/algo-trading**, **backtesting strategies**, building trading tools, and exploring Python trading-related libraries. 
 
 ## Curated Resources
-The curated list of Python libraries and resources for trading is available at [Documentation](https://pytrade.org/doc).
+The curated list of Python libraries and resources for trading is available at [Documentation](https://pytrade.org/doc):
+
+- **[AI Trading](https://pytrade.org/doc/ai-trading/)**: AI trading apps, agent frameworks, LLM frameworks
+- **[Algo Trading](https://pytrade.org/doc/algo-trading/)**: backtesting and live-trading frameworks, hyperparameter optimization, research tools and terminals
+- **[Portfolio, Analytics & Analysis](https://pytrade.org/doc/portfolio/)**: portfolio optimization, trading analytics, factor and technical analysis
+- **[Machine Learning & Statistics](https://pytrade.org/doc/ml/)**: ML/DL/RL, Bayesian statistics, feature engineering
+- **[Quant Libraries](https://pytrade.org/doc/quant/)**: quantitative finance, time series analysis
+- **[Data Stacks](https://pytrade.org/doc/data-stacks/)**: data libraries and tools, formats and storage, streaming, validation, orchestration
+- **[Visualization](https://pytrade.org/doc/visualization/)**: plotting libraries, dashboards, data exploration
+- **[Data Providers](https://pytrade.org/doc/data-providers/)**: market, fundamental and crypto data
+- **[Trading Venues](https://pytrade.org/doc/venues/)**: TradFi, CeFi and DeFi brokers and exchanges
+- **[Others](https://pytrade.org/doc/others/)**: deployment platforms, learning resources, trading strategies, Python acceleration, competitions
 
 ## What You’ll Find
 
